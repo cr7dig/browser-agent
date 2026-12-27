@@ -19,7 +19,7 @@ A lightweight, local-first Windows desktop launcher for running everyday browser
 - **Persistent background runner (`runner.py`):** Runs `browser-use` on a dedicated background `asyncio` event loop thread so the UI stays responsive, keeps the browser window open (`keep_alive=True`) across consecutive tasks sharing the same domain policy, and automatically restarts the browser when switching `allowed_domains`.
 - **Local presets & defaults (`presets.json`):** Stores theme preference, default YouTube quality/fullscreen settings, default Gmail/Amazon actions, favorite channel aliases, contact nicknames, and 1-click preset chips.
 
-<!-- Add expanded card / dark mode screenshots here once uploaded:
+<!-- Gonna add expanded card / dark mode screenshots yaha pe once uploaded:
 | Dark mode (expanded card) | Completed run status |
 | :---: | :---: |
 | ![Dark mode card](screenshots/hub-dark-expanded.png) | ![Completed run](screenshots/hub-run-done.png) |
