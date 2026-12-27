@@ -1,0 +1,8 @@
+.env
+edge-profile/
+chromium-profile/
+uploads/
+presets.json
+__pycache__/
+*.pyc
+app_ctk_backup.py
