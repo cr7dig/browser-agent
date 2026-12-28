@@ -4,7 +4,8 @@ A lightweight, local-first Windows desktop launcher for running everyday browser
 
 <!-- Gonna add main hero screenshot here once uploaded:
 ![Browser Agent Hub — compact light mode](screenshots/hub-compact-light.png)
---><img width="833" height="503" alt="Screenshot 2026-12-28 144012" src="https://github.com/user-attachments/assets/ba57c9d0-4c33-49b4-9dd7-46e680736e1f" />
+--><img width="1127" height="677" alt="image" src="https://github.com/user-attachments/assets/6ad20b2e-f764-43d4-b00d-e0c247be7fd3" />
+
 
 
 ## Features
@@ -24,11 +25,14 @@ A lightweight, local-first Windows desktop launcher for running everyday browser
 | Dark mode (expanded card) | Completed run status |
 | :---: | :---: |
 | ![Dark mode card](screenshots/hub-dark-expanded.png) | ![Completed run](screenshots/hub-run-done.png) |
---><img width="997" height="876" alt="Screenshot 2026-12-28 144226" src="https://github.com/user-attachments/assets/25e93baf-51c3-42b4-86cf-1a5a68a2fcb7" />
+--><img width="1082" height="845" alt="image" src="https://github.com/user-attachments/assets/abd3d13e-8259-4186-a010-8c942e693eed" />
 
-<img width="833" height="803" alt="Screenshot 2026-12-28 144620" src="https://github.com/user-attachments/assets/2e8717d0-fb86-41c9-83b8-4b55e88ea82f" />
 
-<img width="833" height="503" alt="Screenshot 2026-12-28 145302" src="https://github.com/user-attachments/assets/45fbeda4-2973-498a-841f-19719801ae41" />
+<img width="1150" height="832" alt="image" src="https://github.com/user-attachments/assets/49f2d4e6-22e0-4e25-b59f-a482ce7629f8" />
+
+
+<img width="1040" height="646" alt="Screenshot 2026-12-28 151805" src="https://github.com/user-attachments/assets/1e33df2b-ad74-49a5-8f91-5318dc026087" />
+
 
 
 
@@ -59,7 +63,7 @@ my-browser-agent/
 
 1. **Clone the repository**
    ```powershell
-   git clone [https://github.com/cr7dig/my-browser-agent.git](https://github.com/cr7dig/my-browser-agent.git)
+   git clone https://github.com/cr7dig/browser-agent.git
    cd my-browser-agent
    ```
 
