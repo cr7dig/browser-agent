@@ -4,7 +4,8 @@ A lightweight, local-first Windows desktop launcher for running everyday browser
 
 <!-- Gonna add main hero screenshot here once uploaded:
 ![Browser Agent Hub — compact light mode](screenshots/hub-compact-light.png)
--->
+--><img width="833" height="503" alt="Screenshot 2026-12-28 144012" src="https://github.com/user-attachments/assets/ba57c9d0-4c33-49b4-9dd7-46e680736e1f" />
+
 
 ## Features
 
@@ -23,7 +24,13 @@ A lightweight, local-first Windows desktop launcher for running everyday browser
 | Dark mode (expanded card) | Completed run status |
 | :---: | :---: |
 | ![Dark mode card](screenshots/hub-dark-expanded.png) | ![Completed run](screenshots/hub-run-done.png) |
--->
+--><img width="997" height="876" alt="Screenshot 2026-12-28 144226" src="https://github.com/user-attachments/assets/25e93baf-51c3-42b4-86cf-1a5a68a2fcb7" />
+
+<img width="833" height="803" alt="Screenshot 2026-12-28 144620" src="https://github.com/user-attachments/assets/2e8717d0-fb86-41c9-83b8-4b55e88ea82f" />
+
+<img width="833" height="503" alt="Screenshot 2026-12-28 145302" src="https://github.com/user-attachments/assets/45fbeda4-2973-498a-841f-19719801ae41" />
+
+
 
 ## Project Structure
 
